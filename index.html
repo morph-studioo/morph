@@ -6,6 +6,8 @@
 <title>MORPH</title>
 <meta name="claude:search" content="An architectural portfolio website for MORPH – The Twisting Street, a student design for a creative and innovation center in New Cairo. Visitors scroll through the concept, research, form generation, an interactive plan of programmatic zones, drawings, spaces and a full-screen render gallery. Dark, warm timber-toned layout with large imagery, like a high-end architecture studio project page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#12100e;--bg2:#1b1815;--ink:#efe7dc;--mute:#b3a798;--line:#3a332c;--sand:#d8b98f;--acc:#b8323f}
@@ -171,7 +173,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
 <nav id="nav"><b>MORPH</b><div class="scroll" id="links"></div></nav>
 
 <header class="hero" id="top">
-  <div class="pic"><img src="img/hero.jpg" alt="Main exterior render of MORPH – The Twisting Street"></div>
+  <div class="pic"><img src="img/hero.webp" fetchpriority="high" width="1576" height="770" alt="Main exterior render of MORPH – The Twisting Street"></div>
   <div class="in">
     <div><h1>MORPH</h1><div class="sub">The Twisting Street</div></div>
     <div><p>A stable central street wrapped in progressively twisting sections: the building evolves from human order to AI influence, ending in a space where both coexist.</p>
@@ -191,7 +193,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
   </div>
   <p class="quote rv">Architecture is not a fixed object, but a living process of transformation.</p>
   <div class="rv">
-   <figure style="margin-bottom:40px"><img class="zoom" src="img/concept.jpg" alt="Concept sequence from base form to final form"><figcaption>Concept: base form, longitudinal axis, spline control points, section keyframes, target form, final form</figcaption></figure>
+   <figure style="margin-bottom:40px"><img loading="lazy" decoding="async" class="zoom" src="img/concept.webp" alt="Concept sequence from base form to final form"><figcaption>Concept: base form, longitudinal axis, spline control points, section keyframes, target form, final form</figcaption></figure>
    <div class="head" style="margin:0;align-items:start"><h3 style="font-size:clamp(24px,3vw,34px)">Metamorphic architecture</h3><div><p class="lead">An approach that explores the transformation of geometry, space and structure, evolving from a simple form into a complex configuration through deformation, movement and interaction.</p>
     <div class="chips"><span>Human Order</span><span>Spline</span><span>Interpolation</span><span>Unfolding</span><span>Emergence</span><span>Hybrid Intelligence</span></div></div></div>
   </div>
@@ -207,7 +209,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
    <div style="max-width:760px"><h3 style="margin-bottom:22px">Preliminary space program</h3><div class="bars" id="bars"></div>
     <div class="total"><span>Total GFA</span><b>4,275 m²</b></div>
     <p class="note">Approximate areas, as on the board.</p></div>
-   <figure><img class="zoom" src="img/bubble.jpg" alt="Functional relationships and bubble diagram"><figcaption>Functional relationships &amp; bubble diagram: public, semi-public, controlled and private spaces along the central street</figcaption></figure>
+   <figure><img loading="lazy" decoding="async" class="zoom" src="img/bubble.webp" alt="Functional relationships and bubble diagram"><figcaption>Functional relationships &amp; bubble diagram: public, semi-public, controlled and private spaces along the central street</figcaption></figure>
   </div>
   <div class="rv" style="margin-top:clamp(48px,6vw,88px)"><h3 style="margin-bottom:22px">Key architects studied</h3><div class="users four" id="archs"></div></div>
  </div>
@@ -218,11 +220,11 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
   <div class="head rv"><div><span class="kicker">Design development</span><h2>From a rational block to a twisting street</h2></div>
    <p class="lead">A stable, rational base is transformed through spline-guided section deformation, generating a progressively twisted form while keeping a continuous, accessible central street.</p></div>
   <div class="steps rv" id="steps" role="group" aria-label="Form generation stages"></div>
-  <figure class="rv"><div class="pw"><img src="img/formgen.jpg" alt="Form generation: six stages from base form to final form"><span class="hl" id="fhl"></span></div></figure>
+  <figure class="rv"><div class="pw"><img loading="lazy" decoding="async" src="img/formgen.webp" alt="Form generation: six stages from base form to final form"><span class="hl" id="fhl"></span></div></figure>
   <div class="stepview rv" id="stepview" style="margin-top:28px"></div>
-  <figure class="rv" style="margin-top:clamp(48px,6vw,80px)"><img class="zoom" src="img/keyframes.jpg" alt="Progressive twist key frames from 0% to 100%"><figcaption>Progressive twist key frames: 0% rectangular section (human order) to 100% open &amp; dynamic (AI influence); the 80% twisted section is the selected form</figcaption></figure>
+  <figure class="rv" style="margin-top:clamp(48px,6vw,80px)"><img loading="lazy" decoding="async" class="zoom" src="img/keyframes.webp" alt="Progressive twist key frames from 0% to 100%"><figcaption>Progressive twist key frames: 0% rectangular section (human order) to 100% open &amp; dynamic (AI influence); the 80% twisted section is the selected form</figcaption></figure>
   <div class="split rv" style="margin-top:clamp(56px,7vw,104px)">
-   <figure><img class="zoom" src="img/height.jpg" alt="Height and volume distribution diagram"><figcaption>Height &amp; volume distribution</figcaption></figure>
+   <figure><img loading="lazy" decoding="async" class="zoom" src="img/height.webp" alt="Height and volume distribution diagram"><figcaption>Height &amp; volume distribution</figcaption></figure>
    <div><h3>Height rises with the journey</h3><p class="lead" style="margin-top:12px">A gradual increase in height and volume from the regular entrance, through the progressive twist, to the innovation forum. The rising, folded roof culminates in a prominent forum volume that anchors the building.</p></div>
   </div>
  </div>
@@ -232,10 +234,10 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
  <div class="wrap">
   <div class="head rv"><div><span class="kicker">Spatial journey</span><h2>Four zones along one street</h2></div>
    <p class="lead">A short, regular entrance, progressively twisting frames and an unfolded end forum, all organised by one fixed central street.</p></div>
-  <figure class="rv planf"><div class="pw"><img id="planimg" src="img/plan.jpg" alt="Schematic plan showing zoning and circulation along the central street"><span class="hl" id="hl"></span></div><figcaption>Schematic plan (zoning &amp; circulation). Pick a zone to see it from the street.</figcaption></figure>
+  <figure class="rv planf"><div class="pw"><img loading="lazy" decoding="async" id="planimg" src="img/plan.webp" alt="Schematic plan showing zoning and circulation along the central street"><span class="hl" id="hl"></span></div><figcaption>Schematic plan (zoning &amp; circulation). Pick a zone to see it from the street.</figcaption></figure>
   <div class="zones rv" id="zones" role="group" aria-label="Programmatic zones"></div>
   <div class="zv" id="zv" aria-live="polite"></div>
-  <figure class="rv" style="margin-top:clamp(40px,5vw,72px)"><img class="zoom" src="img/journey.jpg" alt="Spatial journey across four programmatic zones and their functions"><figcaption>Spatial journey: programmatic zones and functions</figcaption></figure>
+  <figure class="rv" style="margin-top:clamp(40px,5vw,72px)"><img loading="lazy" decoding="async" class="zoom" src="img/journey.webp" alt="Spatial journey across four programmatic zones and their functions"><figcaption>Spatial journey: programmatic zones and functions</figcaption></figure>
  </div>
 </section>
 
@@ -243,16 +245,16 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
  <div class="wrap">
   <div class="head rv"><div><span class="kicker">Architectural design</span><h2>Frames, street and folded roof</h2></div>
    <p class="lead">An angular, faceted geometry with a folded roof and a prominent innovation forum, read through its section, layers and façade.</p></div>
-  <figure class="rv"><img class="zoom" src="img/section3d.jpg" alt="Conceptual 3D section"><figcaption>Conceptual 3D section: central street, skylight, bridges and double-height innovation forum</figcaption></figure>
+  <figure class="rv"><img loading="lazy" decoding="async" class="zoom" src="img/section3d.webp" alt="Conceptual 3D section"><figcaption>Conceptual 3D section: central street, skylight, bridges and double-height innovation forum</figcaption></figure>
   <div class="split rv" style="margin-top:clamp(56px,7vw,104px)">
-   <figure><img class="zoom" src="img/massing.jpg" alt="Exploded massing diagram"><figcaption>Exploded massing diagram</figcaption></figure>
+   <figure><img loading="lazy" decoding="async" class="zoom" src="img/massing.webp" alt="Exploded massing diagram"><figcaption>Exploded massing diagram</figcaption></figure>
    <div><h3 style="margin-bottom:14px">Exploded massing</h3><div class="layers" id="layers"></div></div>
   </div>
   <div class="split rv" style="margin-top:clamp(56px,7vw,104px)">
    <div><h3 style="margin-bottom:14px">Façade strategy</h3><div class="layers" id="facade"></div></div>
-   <figure><img class="zoom" src="img/facade.jpg" alt="Façade detail with progressive timber frames"><figcaption>Façade: progressive frames, warm materiality, transparent façade</figcaption></figure>
+   <figure><img loading="lazy" decoding="async" class="zoom" src="img/facade.webp" alt="Façade detail with progressive timber frames"><figcaption>Façade: progressive frames, warm materiality, transparent façade</figcaption></figure>
   </div>
-  <figure class="rv" style="margin-top:clamp(56px,7vw,104px)"><img class="zoom" src="img/light.jpg" alt="Natural lighting and ventilation section"><figcaption>Natural lighting &amp; ventilation: controlled skylights, north-facing daylight, stack ventilation, operable low and high vents</figcaption></figure>
+  <figure class="rv" style="margin-top:clamp(56px,7vw,104px)"><img loading="lazy" decoding="async" class="zoom" src="img/light.webp" alt="Natural lighting and ventilation section"><figcaption>Natural lighting &amp; ventilation: controlled skylights, north-facing daylight, stack ventilation, operable low and high vents</figcaption></figure>
  </div>
 </section>
 
@@ -262,8 +264,8 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
    <p class="lead">Transparent façades and double-height spaces keep continuous views between the interior and the outdoor plaza.</p></div>
   <div class="cards rv" id="cards"></div>
   <div class="split rv" style="margin-top:clamp(56px,7vw,104px);grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)">
-   <figure><img class="zoom" src="img/v1.jpg" alt="Seamless visual connection from interior to plaza"><figcaption>Seamless visual connection: continuous views between interior spaces and the outdoor plaza</figcaption></figure>
-   <figure><img class="zoom" src="img/v2.jpg" alt="Section sketch of visual continuity and openness"><figcaption>Visual continuity &amp; openness: transparent façades and double-height spaces</figcaption></figure>
+   <figure><img loading="lazy" decoding="async" class="zoom" src="img/v1.webp" alt="Seamless visual connection from interior to plaza"><figcaption>Seamless visual connection: continuous views between interior spaces and the outdoor plaza</figcaption></figure>
+   <figure><img loading="lazy" decoding="async" class="zoom" src="img/v2.webp" alt="Section sketch of visual continuity and openness"><figcaption>Visual continuity &amp; openness: transparent façades and double-height spaces</figcaption></figure>
   </div>
  </div>
 </section>
@@ -292,7 +294,7 @@ footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
 </main>
 <footer><span>MORPH – The Twisting Street · Creative &amp; Innovation Center</span><a href="#top">Back to top ↑</a></footer>
 
-<dialog id="lb"><div class="lb"><img id="lbimg" alt=""></div><button id="lbx" aria-label="Close">×</button></dialog>
+<dialog id="lb"><div class="lb"><img loading="lazy" decoding="async" id="lbimg" alt=""></div><button id="lbx" aria-label="Close">×</button></dialog>
 
 <script>
 {
@@ -316,12 +318,12 @@ drawStep();
 $('fhl').parentNode.addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100;const i=steps.findIndex(t=>x>=t[2]&&x<t[2]+t[3]);if(i>=0){si=i;drawStep()}});
 $('fhl').parentNode.style.cursor='pointer';
 
-const zones=[["Zone 1","Human Order","Entrance & Exhibition","#d8b98f","A clear, rational and welcoming space with conventional geometry.","img/uj1.jpg",0,23],["Zone 2","Digital Transition","Studios & Learning","#c98a5a","Initial inclination and spatial shift introducing a new geometric language.","img/uj2.jpg",23,24],["Zone 3","AI Adaptation","Labs & Fabrication","#b8323f","More dynamic and interlocking spaces that enable experimentation and making.","img/uj3.jpg",47,30],["Zone 4","Coexistence","Innovation Forum","#7d6bb0","An open and vibrant forum for innovation, collaboration and public engagement.","img/uj4.jpg",77,23]];
+const zones=[["Zone 1","Human Order","Entrance & Exhibition","#d8b98f","A clear, rational and welcoming space with conventional geometry.","img/uj1.webp",0,23],["Zone 2","Digital Transition","Studios & Learning","#c98a5a","Initial inclination and spatial shift introducing a new geometric language.","img/uj2.webp",23,24],["Zone 3","AI Adaptation","Labs & Fabrication","#b8323f","More dynamic and interlocking spaces that enable experimentation and making.","img/uj3.webp",47,30],["Zone 4","Coexistence","Innovation Forum","#7d6bb0","An open and vibrant forum for innovation, collaboration and public engagement.","img/uj4.webp",77,23]];
 let zi=0;
 const drawZones=()=>{
  $('zones').innerHTML=zones.map((z,i)=>`<button style="--zc:${z[3]}" aria-pressed="${i==zi}" data-i="${i}"><small>${z[0]}</small><strong>${z[1]}</strong><small>${z[2]}</small></button>`).join('');
  const z=zones[zi];$('hl').style.left=z[6]+'%';$('hl').style.width=z[7]+'%';
- $('zv').innerHTML=`<img class="zoom fade" src="${z[5]}" alt="${z[0]}: ${z[1]}, interior view"><div class="fade"><span class="kicker">${z[0]} · ${z[2]}</span><h3 style="font-size:clamp(24px,3vw,34px);margin-bottom:12px">${z[1]}</h3><p class="lead">${z[4]}</p></div>`;
+ $('zv').innerHTML=`<img loading="lazy" decoding="async" class="zoom fade" src="${z[5]}" alt="${z[0]}: ${z[1]}, interior view"><div class="fade"><span class="kicker">${z[0]} · ${z[2]}</span><h3 style="font-size:clamp(24px,3vw,34px);margin-bottom:12px">${z[1]}</h3><p class="lead">${z[4]}</p></div>`;
 };
 $('zones').addEventListener('click',e=>{const b=e.target.closest('button');if(b){zi=+b.dataset.i;drawZones()}});
 drawZones();
@@ -334,11 +336,11 @@ const archs=[["Greg Lynn","Animate form: designing with motion and blobs."],["Za
 $('archs').innerHTML=archs.map(u=>`<div><h3>${u[0]}</h3><p>${u[1]}</p></div>`).join('');
 const sus=[["Deep overhangs","Self-shading for façades and glazed areas, reducing direct solar gain."],["External solar screens","Vertical fins on façades to control sun and glare."],["Insulated envelope","High-performance insulation and thermally broken systems."],["Shaded public street","A shaded central street with a cooler, comfortable microclimate."],["Drought-tolerant planting","Native, low-water vegetation suited to Cairo's climate."],["Roof PV","Photovoltaic panels on unshaded roof planes to offset part of the building's electricity demand."]];
 $('sus').innerHTML=sus.map(u=>`<div><h3>${u[0]}</h3><p>${u[1]}</p></div>`).join('');
-const cards=[["Plaza experience","A vibrant public plaza and welcoming entrance connecting community, creativity and innovation.","img/s1.jpg"],["Digital lab","A digital lab for conceptual design, simulation and collaborative creation, inspired by the building's rhythmic structure.","img/s2.jpg"],["Prototyping lab","A hands-on lab where ideas turn into prototypes through making, testing and iterative development.","img/s3.jpg"],["Immersive experience","A space for visual exploration, media art and future-driven exploration of creativity, technology and society.","img/s4.jpg"]];
-$('cards').innerHTML=cards.map(c=>`<figure><div class="ph"><img class="zoom" src="${c[2]}" alt="${c[0]}"></div><h3>${c[0]}</h3><p>${c[1]}</p></figure>`).join('');
+const cards=[["Plaza experience","A vibrant public plaza and welcoming entrance connecting community, creativity and innovation.","img/s1.webp"],["Digital lab","A digital lab for conceptual design, simulation and collaborative creation, inspired by the building's rhythmic structure.","img/s2.webp"],["Prototyping lab","A hands-on lab where ideas turn into prototypes through making, testing and iterative development.","img/s3.webp"],["Immersive experience","A space for visual exploration, media art and future-driven exploration of creativity, technology and society.","img/s4.webp"]];
+$('cards').innerHTML=cards.map(c=>`<figure><div class="ph"><img loading="lazy" decoding="async" class="zoom" src="${c[2]}" alt="${c[0]}"></div><h3>${c[0]}</h3><p>${c[1]}</p></figure>`).join('');
 
-const gal=[["img/hero.jpg","Main entrance and the twisting frames from the plaza"],["img/r2.jpg","The central street beneath the timber frames and skylights"],["img/r1.jpg","Rational entrance, progressive rhythm and rising roof"],["img/section3d.jpg","Conceptual 3D section along the central street"],["img/massing.jpg","Exploded massing: roof, upper floor, ground floor and site plinth"]];
-$('gal').innerHTML=gal.map((g,i)=>`<figure><img class="${i>2?'fit':''}" src="${g[0]}" alt="${g[1]}" loading="${i?'lazy':'eager'}"><figcaption>${g[1]}</figcaption></figure>`).join('');
+const gal=[["img/hero.webp","Main entrance and the twisting frames from the plaza"],["img/r2.webp","The central street beneath the timber frames and skylights"],["img/r1.webp","Rational entrance, progressive rhythm and rising roof"],["img/section3d.webp","Conceptual 3D section along the central street"],["img/massing.webp","Exploded massing: roof, upper floor, ground floor and site plinth"]];
+$('gal').innerHTML=gal.map((g,i)=>`<figure><img decoding="async" class="${i>2?'fit':''}" src="${g[0]}" alt="${g[1]}" loading="${i?'lazy':'eager'}"><figcaption>${g[1]}</figcaption></figure>`).join('');
 const go=d=>{const g=$('gal');g.scrollBy({left:d*g.querySelector('figure').offsetWidth,behavior:'smooth'})};
 $('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
 $('gal').addEventListener('keydown',e=>{if(e.key=='ArrowRight')go(1);if(e.key=='ArrowLeft')go(-1)});
