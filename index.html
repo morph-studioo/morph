@@ -4,15 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MORPH</title>
-<meta name="claude:search" content="An architectural portfolio website for MORPH – The Twisting Street, a student design for a creative and innovation center in New Cairo, with a demonstration booking system. Visitors scroll through concept, research, form generation, plans, drawings and renders, then book experiences or reserve rooms on an interactive floor plan and get a digital ticket with a QR code. Warm timber-toned layout with burgundy accents and large imagery.">
+<meta name="claude:search" content="An architectural portfolio website for MORPH – The Twisting Street, a student design for a creative and innovation center in New Cairo, with a front-end reservation demo. Visitors scroll through concept, research, form generation, plans and renders, then reserve studios, labs or the forum on an interactive plan and receive a demo digital ticket. Dark layout with warm timber tones, burgundy and sand accents and large imagery.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#12100e;--bg2:#1b1815;--ink:#efe7dc;--mute:#b3a798;--line:#3a332c;--sand:#d8b98f;--acc:#b8323f}
-:root[data-theme=light]{color-scheme:light;--bg:#f3eee7;--bg2:#e9e1d6;--ink:#1a1612;--mute:#5d5247;--line:#cfc3b3;--sand:#8a5a2b;--acc:#9e2433}
-@media(prefers-color-scheme:light){:root:not([data-theme]){color-scheme:light;--bg:#f3eee7;--bg2:#e9e1d6;--ink:#1a1612;--mute:#5d5247;--line:#cfc3b3;--sand:#8a5a2b;--acc:#9e2433}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
@@ -279,6 +277,35 @@ input:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
 .tka{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 #printTicket{display:none}
 @media print{body>*:not(#printTicket){display:none!important}#printTicket{display:block!important}#printTicket svg{width:100%;height:auto}}
+.times span.off{opacity:.4;text-decoration:line-through}
+.rz{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px}
+@media(max-width:720px){.rz{grid-template-columns:1fr}}
+.pv{position:relative;border-radius:6px;overflow:hidden;align-self:start}
+.pv img{width:100%;aspect-ratio:4/5;object-fit:cover;animation:kb 14s ease-out both}
+@media(max-width:720px){.pv img{aspect-ratio:16/9}}
+.pv figcaption{position:absolute;inset:auto 0 0 0;padding:60px 18px 18px;background:linear-gradient(transparent,rgba(10,8,6,.92));color:#efe7dc;font-size:14px;margin:0}
+.pv small{color:#d8b98f;font-weight:600}.pv p{margin:6px 0;max-width:none}.pv span{color:#cbbda9}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.ctl{display:grid;gap:18px;align-content:start}
+.blk h4{font:600 13px Manrope,sans-serif;color:var(--sand);margin:0 0 8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:600 14px Manrope,sans-serif;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:99px;padding:8px 16px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.chip:disabled{cursor:default}
+.ctl .cal{max-width:none;margin:0}.ctl .cg button{aspect-ratio:auto;height:40px}
+.ctl .slots{margin:0}.ctl .slot{padding:6px 12px}
+.ctl .ctr{justify-content:flex-start;gap:16px;padding:0}.ctl .ctr button{width:44px;height:44px;font-size:22px}.ctl .ctr output{font-size:34px;min-width:48px}
+#bksum{color:var(--mute);font-size:14px;flex:1}
+.bkw footer:has(#bkn[hidden]){display:none}
+#bkn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.conf{display:grid;place-items:center;text-align:center;padding:40px 0}
+.conf svg{width:240px;height:120px}
+.fr{fill:none;stroke:var(--sand);stroke-width:5;stroke-linecap:round;stroke-dasharray:120;stroke-dashoffset:120;animation:draw .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.conf h3{font-size:28px;margin-top:18px;animation:fade .6s .6s both}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(30px) rotateX(18deg)}to{opacity:1;transform:none}}
+#p-exp .xc,#p-space .xc{animation:fade .6s both}
 /* reveal */
 .rv{transform:translateY(24px);transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
 .rv.in-view{opacity:1;transform:none}
@@ -288,7 +315,7 @@ input:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
 </head>
 <body>
 <div class="prog" id="prog"></div>
-<nav id="nav"><b>MORPH</b><div class="scroll" id="links"></div><a class="btn" href="#book">Book your experience</a></nav>
+<nav id="nav"><b>MORPH</b><div class="scroll" id="links"></div><a class="btn" href="#book" data-tab="space">Reserve your space</a></nav>
 
 <header class="hero" id="top">
   <div class="pic"><img src="img/hero.webp" fetchpriority="high" width="1576" height="770" alt="Main exterior render of MORPH – The Twisting Street"></div>
@@ -296,7 +323,7 @@ input:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
     <div><h1>MORPH</h1><div class="sub">The Twisting Street</div></div>
     <div><p>A stable central street wrapped in progressively twisting sections: the building evolves from human order to AI influence, ending in a space where both coexist.</p>
     <div class="meta"><span>Creative &amp; Innovation Center</span><span>New Cairo, Egypt</span><span>Metamorphic Architecture</span><span>4,275 m² GFA</span></div>
-    <div class="cta"><a class="btn" href="#book" data-tab="exp">Book your experience</a><a class="btn ghost" href="#book" data-tab="space">Reserve a space</a></div></div>
+    <div class="cta"><a class="btn" href="#book" data-tab="space">Reserve your space</a><a class="btn ghost" href="#book" data-tab="exp">Experiences</a></div></div>
   </div>
 </header>
 
@@ -397,22 +424,21 @@ input:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
  </div>
 </section>
 
-<section class="band alt" id="book" data-t="Book">
+<section class="band alt" id="book" data-t="Reserve">
  <div class="wrap">
-  <div class="head rv"><div><span class="kicker">Visit MORPH</span><h2>Book your experience</h2></div><p class="lead">Discover the center through its exhibitions, labs and forum, or reserve a studio, lab or classroom along the twisting street.</p></div>
-  <div class="tabs" id="btabs" role="tablist"><button role="tab" data-tab="exp" aria-selected="true">Book an experience</button><button role="tab" data-tab="space" aria-selected="false">Reserve a space</button><button role="tab" data-tab="mine" aria-selected="false">My bookings<span id="bcount"></span></button></div>
-  <div id="p-exp"><div class="xcards" id="xcards"></div></div>
-  <div id="p-space" hidden>
-   <div class="plbar"><div class="seg" id="floors" role="group" aria-label="Floor level"><button data-f="G">Ground floor</button><button data-f="U" aria-pressed="true">Upper floor</button></div><label for="pdate">Availability on <input type="date" id="pdate"></label></div>
+  <div class="head rv"><div><span class="kicker">Visit MORPH</span><h2>Reserve your space</h2></div><p class="lead">Explore the studios, labs and forum on the plan, pick a time, and receive your digital ticket.</p></div>
+  <div class="tabs" id="btabs" role="tablist"><button role="tab" data-tab="space" aria-selected="true">Spaces</button><button role="tab" data-tab="exp" aria-selected="false">Experiences</button><button role="tab" data-tab="mine" aria-selected="false">My reservations<span id="bcount"></span></button></div>
+  <div class="plbar"><div class="seg" id="floors" role="group" aria-label="Floor level"><button data-f="G">Ground floor</button><button data-f="U" aria-pressed="true">Upper floor</button></div><label for="pdate">Availability on <input type="date" id="pdate"></label></div>
+  <div id="p-space">
    <div class="pw2"><div class="in"><img src="img/plan.webp" alt="Schematic plan of MORPH with reservable spaces"><div id="spots"></div></div></div>
-   <div class="legend"><span class="ok">Available</span><span class="low">Limited availability</span><span class="full">Fully booked</span><span class="na">Not available for reservation</span></div>
+   <div class="legend"><span class="ok">Available</span><span class="low">Limited</span><span class="full">Fully booked</span><span class="na">Not reservable</span></div>
    <div id="rinfo"></div>
-   <p class="note">The plan is the schematic plan from the project board; floor levels follow the exploded massing diagram (ground: exhibition, library, services; upper: studios, classrooms, labs). The coworking space appears in the program but isn't drawn on the plan.</p>
-   <h3 class="rooms-h">All reservable spaces</h3>
+   <h3 class="rooms-h">Reservable spaces · <span id="cdate"></span></h3>
    <div class="xcards" id="rooms"></div>
   </div>
+  <div id="p-exp" hidden><div class="xcards" id="xcards"></div></div>
   <div id="p-mine" hidden></div>
-  <p class="note" style="margin-top:32px">Demonstration prototype: prices, schedules, capacities and availability are sample data. Bookings are saved only in this browser, and no payment is taken.</p>
+  <p class="note" style="margin-top:32px">Front-end demonstration for an academic project: no real reservations, payments or personal details. Availability, schedules and capacities are illustrative. The plan is the board's schematic plan; floor levels follow the exploded massing diagram, and the coworking space appears in the program but isn't drawn on the plan.</p>
  </div>
 </section>
 
@@ -434,9 +460,8 @@ input:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
 
 <dialog id="bk" aria-labelledby="bkh"><div class="bkw">
  <header><div><span class="kicker" id="bkk"></span><h3 id="bkh"></h3></div><button class="x" id="bkx" aria-label="Close">×</button></header>
- <ol class="stp" id="stp"></ol>
  <div id="bkb"></div>
- <footer><button class="btn ghost" id="bkp">Back</button><span id="bkerr" role="alert"></span><button class="btn" id="bkn">Continue</button></footer>
+ <footer><span id="bksum"></span><button class="btn" id="bkn">Confirm reservation</button></footer>
 </div></dialog>
 <div id="printTicket"></div>
 <dialog id="lb"><div class="lb"><img loading="lazy" decoding="async" id="lbimg" alt=""></div><button id="lbx" aria-label="Close">×</button></dialog>
@@ -503,7 +528,6 @@ secs.forEach(s=>so.observe(s));
 addEventListener('scroll',()=>{const h=document.documentElement;$('prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';$('nav').classList.toggle('on',h.scrollTop>innerHeight*.6)},{passive:true});
 }
 </script>
-<script src="js/qrcode.js"></script>
 <script src="js/booking.js"></script>
 </body>
 </html>
